@@ -1,0 +1,470 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		323E86A6F7FE690B543811EC /* AppGroup.swift */ = {isa = PBXBuildFile; fileRef = 4B834C7BDD407C97BAC011E3 /* AppGroup.swift */; };
+		0BE17D700B33F7136D3A5FEF /* GifModels.swift */ = {isa = PBXBuildFile; fileRef = 8AF532179EC4EE0860614741 /* GifModels.swift */; };
+		73AC3AB80035708CCB265AAA /* GifDecoder.swift */ = {isa = PBXBuildFile; fileRef = 7814BDEF5DD90E5167A4EBFA /* GifDecoder.swift */; };
+		1392C37D488A619E6717F059 /* GifStorage.swift */ = {isa = PBXBuildFile; fileRef = D39591326971DFF807380E0C /* GifStorage.swift */; };
+		8FBF9FA1D32FF22F08677E49 /* SampleGifGenerator.swift */ = {isa = PBXBuildFile; fileRef = BDD63CC565C0E26267875849 /* SampleGifGenerator.swift */; };
+		C5497FE9150F63E85A9E0DC4 /* GifWidgetApp.swift */ = {isa = PBXBuildFile; fileRef = E979ACAF3D529446A8E4B990 /* GifWidgetApp.swift */; };
+		D4F2BC273F445D41B9174B14 /* GifLibraryViewModel.swift */ = {isa = PBXBuildFile; fileRef = 5105EC9E9926EBD50756D4A1 /* GifLibraryViewModel.swift */; };
+		4B4D138278F238421DD9BB65 /* AnimatedGifView.swift */ = {isa = PBXBuildFile; fileRef = 68A3665C41233F699BAEBA2B /* AnimatedGifView.swift */; };
+		997FD6081C90B95CA7AF8B06 /* ContentView.swift */ = {isa = PBXBuildFile; fileRef = A0C9C28C1E79D64623A467B6 /* ContentView.swift */; };
+		77177630F61B918EAFCAD824 /* GifDetailView.swift */ = {isa = PBXBuildFile; fileRef = 47A41D246EEE5F433A312A51 /* GifDetailView.swift */; };
+		6DCB8348A5BB45F246B65250 /* Assets.xcassets */ = {isa = PBXBuildFile; fileRef = A354E566CE19C7E54B715BD6 /* Assets.xcassets */; };
+		FC2943383B6BB51516FFBA79 /* GifWidgetExtension.appex */ = {isa = PBXBuildFile; fileRef = 8011A369C1ACF9D9758C0DBF /* GifWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F3AAC458D4564593DB07844A /* AppGroup.swift */ = {isa = PBXBuildFile; fileRef = 4B834C7BDD407C97BAC011E3 /* AppGroup.swift */; };
+		C322EC8C5B5F257FE6565422 /* GifModels.swift */ = {isa = PBXBuildFile; fileRef = 8AF532179EC4EE0860614741 /* GifModels.swift */; };
+		F5DFD07769ADEB7A6B594903 /* GifDecoder.swift */ = {isa = PBXBuildFile; fileRef = 7814BDEF5DD90E5167A4EBFA /* GifDecoder.swift */; };
+		970B59F0CD18A2B7CEE556D7 /* GifStorage.swift */ = {isa = PBXBuildFile; fileRef = D39591326971DFF807380E0C /* GifStorage.swift */; };
+		4B49B284416FF61188C12BE9 /* SampleGifGenerator.swift */ = {isa = PBXBuildFile; fileRef = BDD63CC565C0E26267875849 /* SampleGifGenerator.swift */; };
+		FFE66E9583B1BD5759BF2471 /* GifWidgetBundle.swift */ = {isa = PBXBuildFile; fileRef = 9D0BBD2005F848991A2C3137 /* GifWidgetBundle.swift */; };
+		85C1D6A19FED8A41F181C264 /* GifWidget.swift */ = {isa = PBXBuildFile; fileRef = 12D309E86D6C18ECD440A3C0 /* GifWidget.swift */; };
+		4503BD64A3D2388454481596 /* GifWidgetIntents.swift */ = {isa = PBXBuildFile; fileRef = DE48C46FF80302C312CB14FC /* GifWidgetIntents.swift */; };
+		0C7B138865E66C3AE907B838 /* Assets.xcassets */ = {isa = PBXBuildFile; fileRef = 9C702476B7BAEB0EC25BE67F /* Assets.xcassets */; };
+		354371378AED1EE0DAE9B13F /* WidgetKit.framework */ = {isa = PBXBuildFile; fileRef = C806C78FB8F2736784F9B187 /* WidgetKit.framework */; };
+		5A82E578E71FE6D44CB08DBA /* SwiftUI.framework */ = {isa = PBXBuildFile; fileRef = F6E6D29E65E2051148C17F4C /* SwiftUI.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		99E6A51DA0B86FE48AEB34ED /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AFC74C69B8FAF538E614821C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D2D21055E02F49BDAE8045EA;
+			remoteInfo = GifWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		496AF46EC2762DDF91F78F13 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				FC2943383B6BB51516FFBA79 /* GifWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		F686A9C5857DDD8784944384 /* GifWidgetApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GifWidgetApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8011A369C1ACF9D9758C0DBF /* GifWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = GifWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		4B834C7BDD407C97BAC011E3 /* AppGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppGroup.swift"; sourceTree = "<group>"; };
+		8AF532179EC4EE0860614741 /* GifModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GifModels.swift"; sourceTree = "<group>"; };
+		7814BDEF5DD90E5167A4EBFA /* GifDecoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GifDecoder.swift"; sourceTree = "<group>"; };
+		D39591326971DFF807380E0C /* GifStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GifStorage.swift"; sourceTree = "<group>"; };
+		BDD63CC565C0E26267875849 /* SampleGifGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SampleGifGenerator.swift"; sourceTree = "<group>"; };
+		E979ACAF3D529446A8E4B990 /* GifWidgetApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GifWidgetApp.swift"; sourceTree = "<group>"; };
+		5105EC9E9926EBD50756D4A1 /* GifLibraryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GifLibraryViewModel.swift"; sourceTree = "<group>"; };
+		68A3665C41233F699BAEBA2B /* AnimatedGifView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AnimatedGifView.swift"; sourceTree = "<group>"; };
+		A0C9C28C1E79D64623A467B6 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView.swift"; sourceTree = "<group>"; };
+		47A41D246EEE5F433A312A51 /* GifDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GifDetailView.swift"; sourceTree = "<group>"; };
+		A354E566CE19C7E54B715BD6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		443106DE7F38FEB80FF9BA82 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		735C5FDC40B34A1142F75437 /* GifWidgetApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "GifWidgetApp.entitlements"; sourceTree = "<group>"; };
+		9D0BBD2005F848991A2C3137 /* GifWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GifWidgetBundle.swift"; sourceTree = "<group>"; };
+		12D309E86D6C18ECD440A3C0 /* GifWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GifWidget.swift"; sourceTree = "<group>"; };
+		DE48C46FF80302C312CB14FC /* GifWidgetIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GifWidgetIntents.swift"; sourceTree = "<group>"; };
+		9C702476B7BAEB0EC25BE67F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		5E0DCD715197B3CE586F6984 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		D5AC1467C59D10C001C78EAA /* GifWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "GifWidgetExtension.entitlements"; sourceTree = "<group>"; };
+		C806C78FB8F2736784F9B187 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = "WidgetKit.framework"; path = "System/Library/Frameworks/WidgetKit.framework"; sourceTree = SDKROOT; };
+		F6E6D29E65E2051148C17F4C /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = "SwiftUI.framework"; path = "System/Library/Frameworks/SwiftUI.framework"; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6EFAB1ECC0D092E20FE51FCD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		11EF39465FB5B37CF41E367D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				354371378AED1EE0DAE9B13F /* WidgetKit.framework in Frameworks */,
+				5A82E578E71FE6D44CB08DBA /* SwiftUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		518DA81DB9B99529C0C0AEBE = {
+			isa = PBXGroup;
+			children = (
+				B46A6AFB1DC88CE23F6E63F1 /* Shared */,
+				E21C13DF18E8C6288D24A743 /* GifWidgetApp */,
+				2648E842131D170FFDA3DDB2 /* GifWidgetExtension */,
+				B687106895D06AA330DAFED5 /* Frameworks */,
+				2F3A6B1E78F896718625FF06 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B46A6AFB1DC88CE23F6E63F1 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				4B834C7BDD407C97BAC011E3,
+				8AF532179EC4EE0860614741,
+				7814BDEF5DD90E5167A4EBFA,
+				D39591326971DFF807380E0C,
+				BDD63CC565C0E26267875849,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		E21C13DF18E8C6288D24A743 /* GifWidgetApp */ = {
+			isa = PBXGroup;
+			children = (
+				E979ACAF3D529446A8E4B990,
+				5105EC9E9926EBD50756D4A1,
+				68A3665C41233F699BAEBA2B,
+				A0C9C28C1E79D64623A467B6,
+				47A41D246EEE5F433A312A51,
+				A354E566CE19C7E54B715BD6,
+				443106DE7F38FEB80FF9BA82,
+				735C5FDC40B34A1142F75437,
+			);
+			path = GifWidgetApp;
+			sourceTree = "<group>";
+		};
+		2648E842131D170FFDA3DDB2 /* GifWidgetExtension */ = {
+			isa = PBXGroup;
+			children = (
+				9D0BBD2005F848991A2C3137,
+				12D309E86D6C18ECD440A3C0,
+				DE48C46FF80302C312CB14FC,
+				9C702476B7BAEB0EC25BE67F,
+				5E0DCD715197B3CE586F6984,
+				D5AC1467C59D10C001C78EAA,
+			);
+			path = GifWidgetExtension;
+			sourceTree = "<group>";
+		};
+		B687106895D06AA330DAFED5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C806C78FB8F2736784F9B187 /* WidgetKit.framework */,
+				F6E6D29E65E2051148C17F4C /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		2F3A6B1E78F896718625FF06 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F686A9C5857DDD8784944384 /* GifWidgetApp.app */,
+				8011A369C1ACF9D9758C0DBF /* GifWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0798542DBE752B3FD39862F8 /* GifWidgetApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5505F9AF814A7F0992DE2402 /* Build configuration list for PBXNativeTarget "GifWidgetApp" */;
+			buildPhases = (
+				4821909E9BF9E73E471FEA84 /* Sources */,
+				6EFAB1ECC0D092E20FE51FCD /* Frameworks */,
+				F667297ED3AB90EAC07798D4 /* Resources */,
+				496AF46EC2762DDF91F78F13 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EE1DEC3FECAFB049B3EB4C70 /* PBXTargetDependency */,
+			);
+			name = GifWidgetApp;
+			productName = GifWidgetApp;
+			productReference = F686A9C5857DDD8784944384 /* GifWidgetApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D2D21055E02F49BDAE8045EA /* GifWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8EB251B5FEF9F9B925BE1907 /* Build configuration list for PBXNativeTarget "GifWidgetExtension" */;
+			buildPhases = (
+				37A859133C5B7A49CE597D35 /* Sources */,
+				11EF39465FB5B37CF41E367D /* Frameworks */,
+				B56E96530BC9DC2EBA288692 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GifWidgetExtension;
+			productName = GifWidgetExtension;
+			productReference = 8011A369C1ACF9D9758C0DBF /* GifWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AFC74C69B8FAF538E614821C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					0798542DBE752B3FD39862F8 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					D2D21055E02F49BDAE8045EA = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 7EF2517A8FE63F4681EC5EEA /* Build configuration list for PBXProject "GifWidgetApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = vi;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				vi,
+				en,
+				Base,
+			);
+			mainGroup = 518DA81DB9B99529C0C0AEBE;
+			productRefGroup = 2F3A6B1E78F896718625FF06 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0798542DBE752B3FD39862F8 /* GifWidgetApp */,
+				D2D21055E02F49BDAE8045EA /* GifWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F667297ED3AB90EAC07798D4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6DCB8348A5BB45F246B65250 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B56E96530BC9DC2EBA288692 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C7B138865E66C3AE907B838 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4821909E9BF9E73E471FEA84 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				323E86A6F7FE690B543811EC,
+				0BE17D700B33F7136D3A5FEF,
+				73AC3AB80035708CCB265AAA,
+				1392C37D488A619E6717F059,
+				8FBF9FA1D32FF22F08677E49,
+				C5497FE9150F63E85A9E0DC4,
+				D4F2BC273F445D41B9174B14,
+				4B4D138278F238421DD9BB65,
+				997FD6081C90B95CA7AF8B06,
+				77177630F61B918EAFCAD824,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		37A859133C5B7A49CE597D35 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F3AAC458D4564593DB07844A,
+				C322EC8C5B5F257FE6565422,
+				F5DFD07769ADEB7A6B594903,
+				970B59F0CD18A2B7CEE556D7,
+				4B49B284416FF61188C12BE9,
+				FFE66E9583B1BD5759BF2471,
+				85C1D6A19FED8A41F181C264,
+				4503BD64A3D2388454481596,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EE1DEC3FECAFB049B3EB4C70 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D2D21055E02F49BDAE8045EA /* GifWidgetExtension */;
+			targetProxy = 99E6A51DA0B86FE48AEB34ED /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		969595A508627F35A110362C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		4C95F91A6D5CD87BB5DB8FDD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.9;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C0DD1C3E4BFC124D878FE440 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = GifWidgetApp/GifWidgetApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = GifWidgetApp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gifwidget.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		699FCDBED06EC64C8A6B513F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = GifWidgetApp/GifWidgetApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = GifWidgetApp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gifwidget.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D575AB479E12FC2A0F74F307 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = GifWidgetExtension/GifWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = GifWidgetExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gifwidget.app.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F4E296410894D8ED26377CE5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = GifWidgetExtension/GifWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = GifWidgetExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gifwidget.app.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7EF2517A8FE63F4681EC5EEA /* Build configuration list for PBXProject "GifWidgetApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				969595A508627F35A110362C /* Debug */,
+				4C95F91A6D5CD87BB5DB8FDD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5505F9AF814A7F0992DE2402 /* Build configuration list for PBXNativeTarget "GifWidgetApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C0DD1C3E4BFC124D878FE440 /* Debug */,
+				699FCDBED06EC64C8A6B513F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8EB251B5FEF9F9B925BE1907 /* Build configuration list for PBXNativeTarget "GifWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D575AB479E12FC2A0F74F307 /* Debug */,
+				F4E296410894D8ED26377CE5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AFC74C69B8FAF538E614821C /* Project object */;
+}
