@@ -7,6 +7,10 @@ on:
         description: "Release tag to attach the IPA to (e.g. v1.0.0)"
         required: false
         default: "v1.0.0"
+      runner:
+        description: "macOS runner label (macos-15-intel, macos-26-intel, macos-latest)"
+        required: false
+        default: "macos-15-intel"
   push:
     tags:
       - "v*"
@@ -16,7 +20,7 @@ permissions:
 
 jobs:
   build-ipa:
-    runs-on: macos-latest
+    runs-on: ${{ github.event.inputs.runner || 'macos-15-intel' }}
 
     steps:
       - name: Checkout repository
